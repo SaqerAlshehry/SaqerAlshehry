@@ -39,6 +39,14 @@
 ---
 ## 🚀 Featured Projects
 
+### 📱 Forge — iOS Keyboard App (Available on the App Store)
+
+An AI-powered iOS keyboard that rewrites your prompts into sharper, more detailed requests.
+
+**Tech:** Swift, SwiftUI, StoreKit, Python, FastAPI, OpenAI API, Custom Keyboard Extension
+
+[![App Store](https://img.shields.io/badge/App%20Store-View-blue?style=for-the-badge&logo=apple)](https://apps.apple.com/us/app/forge-ai-prompt-keyboard/id6801895727)
+
 ### 📱 Aletheia — iOS App (Available on the App Store)
 
 Aletheia is a quiet space for discovering and reflecting on ideas through thoughtfully crafted idea cards designed to encourage curiosity and reflection.
