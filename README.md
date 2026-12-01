@@ -58,12 +58,29 @@
 
 ## 🚀 Featured Projects
 
+### 🏎️ F1-RAG: Question Answering over Regulatory Documents
+A RAG system built from scratch (no frameworks) that answers questions about the FIA 2026 Formula 1 Regulations with citations to the exact source page. Includes a hand-verified evaluation set of hard cases.
+
+**Tech:** Python, OpenAI API, NumPy, pypdf
+
+💻 [Repository](https://github.com/SaqerAlshehry/F1-RAG)
+
+
 ### ⌨️ Forge: AI Prompt Keyboard (App Store)
 A system-wide iOS keyboard that turns rough text into a clear, detailed AI prompt with one tap.
 
 **Tech:** Swift, SwiftUI, Custom Keyboard Extension, StoreKit, Python, FastAPI, OpenAI API
 
 [![App Store](https://img.shields.io/badge/App%20Store-View-blue?style=for-the-badge&logo=apple)](https://apps.apple.com/us/app/forge-ai-prompt-keyboard/id6801895727)
+
+
+### 🏙️ Smart City Real-Time Pipeline
+A streaming data pipeline: Kafka ingests city data, Spark Structured Streaming processes it, PostgreSQL stores it and a Streamlit dashboard shows it live. Runs with Docker Compose.
+
+**Tech:** Python, Apache Kafka, Apache Spark, PostgreSQL, Streamlit, Docker
+
+💻 [Repository](https://github.com/SaqerAlshehry/Real-Time-City-Pipeline)
+
 
 ### 💡 Aletheia: A Space for Ideas (App Store)
 A calm, distraction-free app for discovering and reflecting on ideas one at a time, with AI-generated idea cards.
@@ -72,12 +89,14 @@ A calm, distraction-free app for discovering and reflecting on ideas one at a ti
 
 [![App Store](https://img.shields.io/badge/App%20Store-View-blue?style=for-the-badge&logo=apple)](https://apps.apple.com/sa/app/aletheia-a-space-for-ideas/id6758401904)
 
+
 ### 👓 VeinSight AR: Graduation Project
 AR glasses that help clinicians find veins for IV insertion. An NIR camera and a computer vision pipeline segment the veins, measure their diameter and straightness, and rank insertion points, shown as a real-time overlay on AR glasses.
 
 **Tech:** Python, Computer Vision, Raspberry Pi, NIR camera, Rokid Max AR glasses
 
 💻 [Repository](https://github.com/SafeVein/VeinMap-project-raspberry-pi)
+
 
 ### 🔍 Acoustic Leak Detection: Machine Learning (Halliburton internship)
 We built ML models that classify leakage types from their acoustic signatures into four categories (gas → gas, gas → liquid, liquid → gas, liquid → liquid). Random Forest reached 96.6% accuracy and 100% recall, compared against SVM and KNN.
@@ -86,12 +105,6 @@ We built ML models that classify leakage types from their acoustic signatures in
 
 📄 [View Presentation](https://drive.google.com/file/d/1-ct2U3u3HjMeOY0nkFWbvhKVh6_gzUib/view?usp=sharing)
 
-### 🏙️ Smart City Real-Time Pipeline
-A streaming data pipeline: Kafka ingests city data, Spark Structured Streaming processes it, PostgreSQL stores it and a Streamlit dashboard shows it live. Runs with Docker Compose.
-
-**Tech:** Python, Apache Kafka, Apache Spark, PostgreSQL, Streamlit, Docker
-
-💻 [Repository](https://github.com/SaqerAlshehry/Real-Time-City-Pipeline)
 
 ### 📡 Radar System: IoT Embedded Project
 A radar system on the ESP32-S3 that detects nearby objects with a Time-of-Flight distance sensor, with a servo motor, RGB LED, buzzer and push button all running concurrently on FreeRTOS.
