@@ -30,6 +30,8 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
@@ -80,6 +82,14 @@ A streaming data pipeline: Kafka ingests city data, Spark Structured Streaming p
 **Tech:** Python, Apache Kafka, Apache Spark, PostgreSQL, Streamlit, Docker
 
 💻 [Repository](https://github.com/SaqerAlshehry/Real-Time-City-Pipeline)
+
+
+### 📈 Saudi Stocks Analytics: PySpark → Power BI
+A PySpark pipeline and Power BI report on 10 Saudi (Tadawul) stocks. Cleans real Yahoo Finance data issues (holiday filler rows, broken volume data, bad price prints), then models returns, drawdowns, volatility and correlations as a star schema for Power BI. CI-tested, with a live Streamlit dashboard.
+
+**Tech:** Python, PySpark, Power BI, DAX, Streamlit, pytest, GitHub Actions
+
+💻 [Repository](https://github.com/SaqerAlshehry/saudi-stocks) · 📊 [Live Dashboard](https://saudi-stocks.streamlit.app)
 
 
 ### 💡 Aletheia: A Space for Ideas (App Store)
