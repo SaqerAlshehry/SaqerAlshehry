@@ -85,7 +85,7 @@ A streaming data pipeline: Kafka ingests city data, Spark Structured Streaming p
 
 
 ### 📈 Saudi Stocks Analytics: PySpark → Power BI
-A PySpark pipeline and Power BI report on 10 Saudi (Tadawul) stocks. Cleans real Yahoo Finance data issues (holiday filler rows, broken volume data, bad price prints), then models returns, drawdowns, volatility and correlations as a star schema for Power BI. CI-tested, with a live Streamlit dashboard.
+A PySpark pipeline and Power BI report on 10 Saudi (Tadawul) stocks. It cleans real Yahoo Finance data and models returns, risk and correlations, with a live Streamlit dashboard.
 
 **Tech:** Python, PySpark, Power BI, DAX, Streamlit, pytest, GitHub Actions
 
